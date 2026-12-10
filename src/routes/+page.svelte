@@ -79,6 +79,7 @@
     {/each}
   </ul>
   <p><strong>Hobbies:</strong> {@html site.hobbies}</p>
+  <p><strong>X Scholar:</strong> my posts on X as a <a href="/x-scholar/">Google Scholar profile</a>, where likes count as citations. Idea from <a href="https://wenhaochai.com/pages/x-scholar.html">Wenhao Chai</a>.</p>
 </Section>
 
 {#if talks.length}

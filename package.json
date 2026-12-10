@@ -7,7 +7,8 @@
 		"dev": "vite dev",
 		"build": "vite build && node scripts/slides-build.mjs",
 		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo ''"
+		"prepare": "svelte-kit sync || echo ''",
+		"x-scholar": "node scripts/x-scholar.mjs"
 	},
 	"devDependencies": {
 		"@resvg/resvg-js": "^2.6.2",
