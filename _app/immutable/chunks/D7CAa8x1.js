@@ -1,4 +1,4 @@
-import{t as e}from"./BzobVKJF.js";var t={name:`Zexi "Jesse" Zhang`,nameZh:`张泽西`,photo:`/images/avatar.jpg`,intro:`I am a CS Ph.D. student at
+import{t as e}from"./BzobVKJF.js";var t={name:`Zexi "Jesse" Zhang`,nameZh:`张泽西`,photo:`/images/avatar.jpg`,email:`jesse.zhang25@imperial.ac.uk`,intro:`I am a CS Ph.D. student at
     <a href="https://www.imperial.ac.uk/">Imperial College London</a> and a member of
     the <a href="https://www.swirl.uk/home">Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab</a>,
     advised by <a href="https://stepjam.github.io/">Stephen James</a>. My research focuses on
