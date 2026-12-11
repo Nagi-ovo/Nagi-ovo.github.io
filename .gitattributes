@@ -1,0 +1,2 @@
+# Exported slide decks (single-file HTML with inlined assets): keep them out of GitHub language stats.
+static/slides/** linguist-generated
