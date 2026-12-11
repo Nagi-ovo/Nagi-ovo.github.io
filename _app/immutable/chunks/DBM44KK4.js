@@ -1,6 +1,6 @@
 import{t as e}from"./BzobVKJF.js";var t={name:`Zexi "Jesse" Zhang`,nameZh:`张泽西`,photo:`/images/avatar.jpg`,intro:`I am a CS Ph.D. student at
     <a href="https://www.imperial.ac.uk/">Imperial College London</a> and a member of
-    the <a href="https://www.swirl.uk/home">Safe Whole-body Intelligent Robotics Lab (SWIRL)</a>,
+    the <a href="https://www.swirl.uk/home">Scalable Whole-body Intelligent Robot Learning (SWIRL) Lab</a>,
     advised by <a href="https://stepjam.github.io/">Stephen James</a>. My research focuses on
     foundation models in robot learning. I also enjoy running RL on myself in the real world, where rewards
     are sparse and there is no reset button :)`,research:`My research focuses on enabling intelligent agents, particularly humanoid robots, to
