@@ -1,7 +1,7 @@
 <script>
-  import { site } from '$lib/config/site.js';
-  import { icons } from '$lib/icons/index.js';
-  import { copyText } from '$lib/utils/clipboard.js';
+  import { site } from '#lib/config/site.js';
+  import { icons } from '#lib/icons/index.js';
+  import { copyText } from '#lib/utils/clipboard.js';
   import Email from './Email.svelte';
 </script>
 

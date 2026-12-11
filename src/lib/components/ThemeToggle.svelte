@@ -1,6 +1,6 @@
 <script>
   import { onMount } from 'svelte';
-  import { icons } from '$lib/icons/index.js';
+  import { icons } from '#lib/icons/index.js';
 
   // The inline script in app.html applies a saved choice before first paint;
   // without one the page follows the system (see the dark blocks in app.css).

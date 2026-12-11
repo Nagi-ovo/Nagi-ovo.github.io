@@ -1,5 +1,5 @@
 <script>
-  import { copyText } from '$lib/utils/clipboard.js';
+  import { copyText } from '#lib/utils/clipboard.js';
   import GithubStars from './GithubStars.svelte';
 
   let { pub } = $props();

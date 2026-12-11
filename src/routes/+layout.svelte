@@ -1,7 +1,7 @@
 <script>
   import '../app.css';
   import { page } from '$app/state';
-  import ThemeToggle from '$lib/components/ThemeToggle.svelte';
+  import ThemeToggle from '#lib/components/ThemeToggle.svelte';
 
   let { children } = $props();
 

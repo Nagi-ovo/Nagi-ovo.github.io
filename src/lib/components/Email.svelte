@@ -1,6 +1,6 @@
 <script>
   import { onMount } from 'svelte';
-  import { getEmail, copyEmail } from '$lib/utils/email.js';
+  import { getEmail, copyEmail } from '#lib/utils/email.js';
 
   // address=true  -> CSS-reversed obfuscated address (Contact section)
   // children      -> custom content, e.g. an icon (header link row); `label` names it

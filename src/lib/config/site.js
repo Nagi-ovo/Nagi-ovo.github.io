@@ -2,7 +2,7 @@
 // Edit this file to change your name, intro, links, awards, hobbies, etc.
 // Structured lists (publications, experience, software) live in src/lib/data/.
 
-import { icons } from '$lib/icons/index.js';
+import { icons } from '#lib/icons/index.js';
 
 export const site = {
   name: 'Zexi "Jesse" Zhang',

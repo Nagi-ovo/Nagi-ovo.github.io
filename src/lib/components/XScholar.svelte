@@ -7,14 +7,14 @@
   // X Scholar: my X posts laid out as a Google Scholar profile, likes as citations.
   // Data: src/lib/data/x-scholar.json, regenerated with `bun run x-scholar` from an
   // X Creator Studio export. Metrics are computed at build time and prerendered.
-  // Rendered by /x-scholar/ (lang="en") and /x-scholar/zh/ (lang="zh"); see $lib/x-scholar-lang.js.
+  // Rendered by /x-scholar/ (lang="en") and /x-scholar/zh/ (lang="zh"); see #lib/x-scholar-lang.js.
   // Sizes, spacing and colours follow the live Scholar profile page (measured at 1440px).
   import { onMount } from 'svelte';
   import { goto } from '$app/navigation';
-  import { PATHS, saveLang } from '$lib/x-scholar-lang.js';
-  import posts from '$lib/data/x-scholar.json';
-  import { site } from '$lib/config/site.js';
-  import { icons } from '$lib/icons/index.js';
+  import { PATHS, saveLang } from '#lib/x-scholar-lang.js';
+  import posts from '#lib/data/x-scholar.json';
+  import { site } from '#lib/config/site.js';
+  import { icons } from '#lib/icons/index.js';
 
   const HANDLE = 'Nag1ovo';
   const PAGE = 20;

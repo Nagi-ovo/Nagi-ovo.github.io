@@ -1,5 +1,5 @@
 <script>
-  import { site } from '$lib/config/site.js';
+  import { site } from '#lib/config/site.js';
   import SocialLinks from './SocialLinks.svelte';
 </script>
 

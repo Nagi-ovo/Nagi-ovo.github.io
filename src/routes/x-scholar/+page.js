@@ -1,6 +1,6 @@
 import { browser } from '$app/environment';
 import { redirect } from '@sveltejs/kit';
-import { langRedirect, savedLang } from '$lib/x-scholar-lang.js';
+import { langRedirect, savedLang } from '#lib/x-scholar-lang.js';
 
 // Client-side navigation skips the pre-paint script, so apply the same rule here.
 export function load({ url }) {
